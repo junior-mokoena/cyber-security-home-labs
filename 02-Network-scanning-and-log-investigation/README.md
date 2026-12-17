@@ -12,7 +12,7 @@ Test to see if we can brute force our way into the hardened server
 - Tools: Hydra
 
 ## Steps Taken
-1. Used nmap `nmap -sn 10.0.2.0/24` to discover what's live on my network and 4 host were found and I run `ip a` on the attack machine to see what ip address belogned to the attack machine and also on the target machine. Run `nmap 10.0.2.3` to see which ports are open and it was only port 22.
+1. Used nmap `nmap -sn 10.0.2.0/24` to discover what's live on my network and 4 host were found and I run `ip a` on the attack machine to see what ip address belonged to the attack machine and also on the target machine. Run `nmap 10.0.2.3` to see which ports are open and it was only port 22.
 
 2. Tried to brute-force my way into the server using `hydra -l kb -P text.txt ssh://10.0.2.3` and this was the output
 
